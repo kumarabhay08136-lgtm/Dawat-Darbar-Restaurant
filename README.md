@@ -171,10 +171,15 @@ Web Development Project
 
 same images 
 
-![alt text](<Screenshot 2026-08-25 113510.png>)
-![alt text](<Screenshot 2026-08-25 113531.png>)
-![alt text](<Screenshot 2026-08-25 113543.png>)
-![alt text](<Screenshot 2026-08-25 113606.png>)
-![alt text](<Screenshot 2026-08-25 113618.png>)
+<img width="1905" height="907" alt="Screenshot 2026-08-25 113510" src="https://github.com/user-attachments/assets/a02850ee-0fce-4934-8189-80d04a7e6077" />
+
+<img width="1911" height="907" alt="Screenshot 2026-08-25 113531" src="https://github.com/user-attachments/assets/ed8edd04-4df4-4a9a-91bc-7ba8acae2afe" />
+<img width="1903" height="918" alt="Screenshot 2026-08-25 113543" src="https://github.com/user-attachments/assets/e55dfd9b-9aa7-4955-b662-8aedff7c7e43" />
+<img width="1897" height="926" alt="Screenshot 2026-08-25 113606" src="https://github.com/user-attachments/assets/6140f787-3db9-492c-98f5-f8440f4aa439" />
+<img width="1905" height="907" alt="Screenshot 2026-08-25 113618" src="https://github.com/user-attachments/assets/9c0d0559-cb4a-4dce-b1ed-0fbf9b26525e" />
+
+
+
+
 
 
